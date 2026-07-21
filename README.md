@@ -22,3 +22,7 @@ Power cables ( Type C )
 The only thing not listed in this build is if you want to setup a system to hold the parts. We are using Black 3mm Acrylic to hold everything in place. The design files can be found on the Github. 
 
 You can see the project in person at Def Con 34 at the Hacker Warehouse booth or by finding ITZ.GHRIZ walking around. 
+
+Software:
+
+You can use https://cemaxecuter.com/ with the base os and GNU Radio to operate this. We will also have a custom package for relase. 
